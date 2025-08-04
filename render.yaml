@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: telegram-system-messages-cleaner
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TOKEN
+        fromGroup: false
+        value: 8474889296:AAH2NRFnNlcK6f5LZwVsQ-hd0y2-KERYxVI
