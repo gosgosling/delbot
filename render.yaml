@@ -1,6 +1,6 @@
 services:
   - type: worker
-    name: telegram-system-messages-cleaner
+    name: delbot
     runtime: python
     buildCommand: pip install -r requirements.txt
     startCommand: python bot.py
